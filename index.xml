@@ -6,8 +6,173 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
     <copyright>This work is licensed under a Creative Commons Attribution-NonCommercial 3.0 Unported License.</copyright>
-    <lastBuildDate>Mon, 14 Sep 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="/" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Where&#39;s the Job I Used to Love?</title>
+      <link>https://heyitsalex.net/where-is-the-job-i-used-to-love/</link>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://heyitsalex.net/where-is-the-job-i-used-to-love/</guid>
+      <description>
+&lt;div class=&#34;interlude&#34;&gt;
+    &lt;p&gt;If this post feels a bit redundant with previous writings, that&amp;rsquo;s because it was meant as a one-time dump/summary for me to share internally at the company I work for. I thought I&amp;rsquo;d publish it here for public consumption because I&amp;rsquo;ve since talked to friends outside my work place and needed a public link to share. When I use &amp;ldquo;we&amp;rdquo; inthis post, it&amp;rsquo;s because the original intended audience was composed exclusively of software engineers.&lt;/p&gt;
+ 
+&lt;/div&gt;
+
+&lt;p&gt;&lt;em&gt;In case the content does not make it obvious, the following are my own words. Involvement of machines was limited to capturing my keystrokes, transmitting bytes, storing them, rendering them back as sentences on your screen and other duties that do not involve creating imperfect-but-human stories.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;In this post, I’m going over my reflection and thoughts around the work of software engineering.&lt;/p&gt;
+&lt;p&gt;Spoiler: I’m repulsed by AI and what we, as members of the tech industry, are arrogantly pushing on the world. But before we get there, I’m taking a few detours and I hope you’ll get something from tagging along.&lt;/p&gt;
+&lt;h2 id=&#34;chapter-1-were-young-and-enjoying-it&#34;&gt;Chapter 1: We’re Young and Enjoying It&lt;/h2&gt;
+&lt;p&gt;We used to have fun. Way more fun. If you were doing software engineering around between 2010 and 2015 (those are approximate years based on my own personal path), it really felt like we were a bunch of geeks enjoying building stuff together. I know it will sound careless, insensitive and non-inclusive to the modern software engineer but we had things like bot plugins that existed just for doing pranks (a backdoor to messaging someone and mess with them) or using some clever heuristics to provoke laugher. We used to joke that my bot called &lt;a href=&#34;https://github.com/alexandre-normand/slackscot#create-your-own-slackscot&#34;&gt;&lt;em&gt;youppi&lt;/em&gt;&lt;/a&gt; was the first &lt;strong&gt;AAI&lt;/strong&gt; (&lt;em&gt;&lt;strong&gt;Artificial&lt;/strong&gt;&lt;/em&gt; &lt;strong&gt;A&lt;/strong&gt;rtificial &lt;strong&gt;I&lt;/strong&gt;ntelligence).&lt;/p&gt;
+&lt;p&gt;That joke, while still funny, brings me back to a harsh reality today: we’re now inundated with bots that disconnect us from the human connection we so crave more than ever. And those bots are supposedly &lt;em&gt;&lt;strong&gt;Actual&lt;/strong&gt;&lt;/em&gt; &lt;strong&gt;A&lt;/strong&gt;rtificial &lt;strong&gt;I&lt;/strong&gt;ntelligence(side-note: it’s a little funny that this still resolves to an &lt;strong&gt;AAI&lt;/strong&gt; acronym).&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://heyitsalex.net/images/youppi-working-from-home.png&#34; alt=&#34;youppi in action&#34;&gt;&lt;/p&gt;
+&lt;p&gt;My poor little youppi runs in silence now (yes, it still runs) in an abandoned slack workspace. It never had intelligence. Its most effective and popular feature was the &lt;a href=&#34;https://github.com/alexandre-normand/slackscot/blob/master/plugins/fingerquoter.go#L54&#34;&gt;finger quoter plugin&lt;/a&gt; that occasionally picked a message, found a 4 letter or longer word and just repeated it back with quotes. Your friend saying &lt;em&gt;I’m working from home today&lt;/em&gt; might trigger youppi to say &lt;em&gt;“working”,&lt;/em&gt; &lt;em&gt;“home” or “today”&lt;/em&gt;. It was sassy and made people smile. That put us in the mood to just make fun of each other and ourselves. The fact that we all knew it was random without intelligence somehow made it more fun. There was always a valid interpretation to youppi’s sassiness which I thought was a nice example of human’s creativity. youppi did not tell a story or imply anything but we’d each have our own made-up interpretation and story that we projected on to it.&lt;/p&gt;
+&lt;p&gt;While that just sounds like I’m saying we were playing games all day, the reality was that we were just &lt;em&gt;making the work fun&lt;/em&gt; and weaving that in. I remember an engineer traveling from our &lt;em&gt;other&lt;/em&gt; office that sat down close to my team for a week. He also happened to be part of our slack channel. At some point, he looked at us laughing and said “how do you guys mess around and still get so much work done?”.&lt;/p&gt;
+&lt;p&gt;I don’t think it was accidental. Humor tends to enable and facilitate honest and transparent conversation. Yes, we were having fun. That made us all more connected with each other and we &lt;em&gt;cared&lt;/em&gt; to be doing good work together. And we never felt the need to schedule an hour of fun on Fridays.&lt;/p&gt;
+&lt;h2 id=&#34;chapter-2-business-first&#34;&gt;Chapter 2: Business First™&lt;/h2&gt;
+&lt;p&gt;Some people say it was when Elon Musk trimmed down Twitter and set the tone for getting back to your desk and stop fooling around. I don’t know how true that is but I do know that by the time I joined Datadog in 2021, people were very serious and all about business.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Be the change you want to see&lt;/em&gt;, I told myself. So I found my people and we had fun. It wasn’t as woven into the work itself but it was fine. I swear, it was &lt;em&gt;just fine&lt;/em&gt;, stop insisting. And I’m still happy to have been given the opportunity to address once and for all the gif vs jif pronunciation debate in my &lt;a href=&#34;https://datadog.zoom.us/rec/share/OoVyJwo8KsNWVQs8MwwOw72byBrOLskVCed7hGJOxmjlhLYOSOSrs4HsT0-Q1H5o.66IFWKoFvQeu9kbc&#34;&gt;Gift of Giffing presentation&lt;/a&gt; (fast-forward to 32m30s if you’re curious).&lt;/p&gt;
+&lt;p&gt;Fast-forward to the day the AI crazy train started. If you remember, it was sold to us as a way to do the tedious tasks like write tests. &lt;em&gt;But&lt;/em&gt; &lt;em&gt;&lt;strong&gt;I&lt;/strong&gt;&lt;/em&gt; &lt;em&gt;like writing tests&lt;/em&gt;. And then we saw it go on to writing some functions. &lt;em&gt;Don’t you dare take this away from me and tell me it’s a service.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;I’m a creative person. Code is the way I channeled that creativity into a profitable income but I’m also a decent photographer too (and made some side-income back in the day) and I had dreams of being a writer when I was a kid. Generative AI came in to replace all of that fun work and, obviously, I wasn’t going to embrace that. Do you really think I’m that stupid? Ok yeah, I &lt;em&gt;have&lt;/em&gt; done my share of stupid but surely this wasn’t one of them.&lt;/p&gt;
+&lt;h2 id=&#34;chapter-3-confirmation&#34;&gt;Chapter 3: Confirmation&lt;/h2&gt;
+&lt;p&gt;I’m fully aware of confirmation bias. But that doesn’t automatically mean that me finding confirmation that generative AI/LLMs were terrible is &lt;em&gt;wrong&lt;/em&gt;. And oh boy, it wasn’t hard to find confirmation that this was not the path I wanted to be on.
+Wanna do a quick fire list of telltale signs?&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://futurism.com/artificial-intelligence/ai-companies-destroying-rare-books&#34;&gt;AI companies bought antique books to ingest and train models on before destroying them&lt;/a&gt;. Tell that to your grandmother and see what she thinks about those boys. &lt;em&gt;Oh those naughty little thieves, get me their mother on the phone&lt;/em&gt;. Yes, I imagine the grandmother having the impression that it’s brothers from the same mother.&lt;/li&gt;
+&lt;li&gt;AI use linked to suicides, mental health issues and &lt;a href=&#34;https://futurism.com/ai-students-dark-personality&#34;&gt;correlating to psychopathy&lt;/a&gt;. I’m no scientist and it’s definitely hot headlines to get views and ad money but it does make you wonder.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://futurism.com/artificial-intelligence/high-schoolers-romantic-relationship-with-ai&#34;&gt;People getting into romantic relationships with “an AI”&lt;/a&gt;? That one is clearly a sign that we were already craving connection. For that, I also blame social networks and the enshittification/commercialization of the internet. But this still isn’t a good next move.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.youtube.com/watch?v=X71le3av1So&#34;&gt;The US power grid is already in a state of neglect&lt;/a&gt; and we’ve all heard about how a &lt;a href=&#34;https://futurism.com/science-energy/data-centers-emit-more-than-countries&#34;&gt;few data centers powering “AI” need as much power as some countries&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;I admit I feel cheap because it’s too easy to find confirmation that this is &lt;em&gt;not&lt;/em&gt; a good idea. But I realize that if I was searching for the opposite stories, I’d find enthusiastic fans of AI as a force for abundance, unlimited leisure time, equality for all. It comes down to your own intuition. Are you feeling the wave of abundance coming for &lt;em&gt;you&lt;/em&gt;? Are you feeling great with all that leisure time you’ve got now that you’ve adopted AI?&lt;/p&gt;
+&lt;h2 id=&#34;chapter-4-interlude&#34;&gt;Chapter 4: Interlude&lt;/h2&gt;
+&lt;p&gt;Before going further, I’ve got a personal story to share. It’s a true story and yet, it might seem made-up to manipulate your emotions. Take it for what you will.&lt;/p&gt;
+&lt;p&gt;In the summer of 2025, my mother was hospitalized. She was confused and unable to take care of herself. It was one day in May that she called the police to tell them her fridge was not working. And they seemed to think that the fridge was important business because they sent people to have a look and they brought her to the hospital fo examination. In case you’re wondering, no, I don’t have any details on what happened to the fridge to this day.&lt;/p&gt;
+&lt;p&gt;A few days prior, I had texted my sister to see if she had also noticed something weird with her and, of course, she had. I had personally been worried when she had missed my daughter and then my own birthday for the first time. But my mother lives on the &lt;em&gt;other coast&lt;/em&gt; so I did not really see it coming. In hindsight, he cognitive decline was slow and then very fast. We flew her here, to British-Columbia where she spent the summer with us. There’s a full episode that could be made about the adventure that was getting my mother back to our place but that’s planned for an upcoming spin-off series called &lt;em&gt;My Sister Loves Drama&lt;/em&gt;.&lt;/p&gt;
+&lt;p&gt;My mother was here and many things were difficult. So difficult. But to just pick one thing, I’ll expand on my attempting to unlock access to her utilities, bank accounts and everything else we needed to take care of all the months of neglect before her hospitalization. It’s hard to fully internalize what a tangled mess accounts and identification is until you’re confronted with a loved one that needs access to their bank account which requires a form of verification that is an email account that is behind a forgotten password with a recovery email that is behind another forgotten password which, itself has a recovery email that’s the first account.&lt;/p&gt;
+&lt;p&gt;She had a little notebook where she kept things such as passwords. But, trying to be good with security, she wouldn’t just write username &lt;em&gt;and&lt;/em&gt; passwords together. Of course not, because &lt;em&gt;that&lt;/em&gt; wouldn’t be secure. So what we had was a collection of random passwords and notes along with dates of bills paid, appointments and miscellaneous unstructured data in faded pencil.
+After figuring out a rough dependency graph between accounts, I figured that getting into her hotmail account was key as it would unlock her bank account, gmail account and, transitively, a bunch more that would be recovered from those.&lt;/p&gt;
+&lt;p&gt;Evening after evening, I’d have her go through her notebook and try and identify what could be the password for her hotmail account. Here’s a reenactment:&lt;/p&gt;
+&lt;p&gt;Mother: Dolphin120March
+Me: No
+Mother: light61god
+Me: Hum, doesn’t work
+Mother: Dolphin120March
+Me (turning back in hesitation): No luck
+Mother: light61god
+Me: Didn’t we try this one already? Nah, that’s not it.
+Mother: dog1nf1elds
+Me: Hold on. No, that’s not it either.
+Mother: light61god
+Me: No, we just tried that one.
+Mother: Are you sure? Can you try it?
+Me: Nope, that’s not it.
+If you’ve never seen &lt;a href=&#34;https://www.youtube.com/watch?v=vajoYW9p5l0&#34;&gt;Louis CK’s bit about kids asking questions&lt;/a&gt;, albeit a was a very different story, this somehow felt almost the same. It was a quick back and forth that felt to me like it would never end. Never. A few days later (I “had” a few other things to do before we could go back to unlocking her accounts), we try again.
+Mother: Dolphin120March
+Me: No, we’ve already tried this one.
+Mother: What about light61god?
+Me: No, that’s not it
+At this point, I’m not even typing anymore.
+Mother: Dolphin121June
+Me: No, we’ve gone over that one already.
+Dramatic silence.
+Me: Hold on, what did you just say?
+And that’s how we finally got the password to one account that was used as a recovery for another account which was the verification email for her bank account and many others.
+The point of this side-story is that cognition (the fancy word for using your brain) is pretty cool and we take it for granted. I don’t know how my mother got into that state. She retired and moved where she didn’t have as many friendly neighbors to socialize with. She stopped challenging herself without even realizing it. Or at least, that&amp;rsquo;s my unverified hypothesis but it’s not like doctors have proposed a better one. Officially, they still don’t know.
+It’s too late for my mother now. The relationship I can have with her is weird because she confuses me for either my dead uncle or the guy that used to be her landlord.
+While I’m thankful for having had the chance to live this, however hard it was, I wouldn’t want to impose that on my wife or kids. For one, they saw my mother struggle, they tried helping and they still talk about it. It was hard for them as well and I don’t think they need to relive this again with &lt;em&gt;their&lt;/em&gt; parents. I fully intend to keep learning new things and challenging my brain until I’m dead. In a way, this was her gift to me. The ghost of the future showing me what my life could be like.
+I don’t &lt;em&gt;know&lt;/em&gt; that turning off our brains and delegating our work to AI agents will inevitably lead to cognitive decline as severe as what my mother has but I’m certainly not inclined to want to test that out. If there’s even a chance that it &lt;em&gt;could,&lt;/em&gt; it’s enough for me to know my path.&lt;/p&gt;
+&lt;h2 id=&#34;chapter-5-non-negotiables&#34;&gt;Chapter 5: Non-negotiables&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;The treat of cognitive decline&lt;/strong&gt; is my first non-negotiable as it relates to support for LLMs/”AI”. Because using AI has a real chance of contributing to cognitive decline, I can’t get on board. That alone would be enough for me but I have others, if you want to hear them out.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Impact on the land&lt;/strong&gt; (aka: “the environment”): data center build out, mining to make all the extra computing devices, new power generation. Technology has a cost and maybe it’s time to try to be more efficient with what we already have instead of devour the land for something people don’t actually want.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Loss of Freedom&lt;/strong&gt;: We, here at Datadog, are already building systems &lt;em&gt;for machines&lt;/em&gt; and &lt;em&gt;using machines&lt;/em&gt; to do it. It’s not really people on the other side playing with Datadog thinking “woah, I can’t believe I get to see live profiling data for all my services. Look at how much CPU this encoder is using”. Let me repeat that: most engineers are acting as meat proxies just pushing buttons to build stuff for machines, by machines. Who’s in control? Are we becoming slaves to machines? If you know me personally, you’ll know this to be true: I’m trying to &lt;em&gt;break out&lt;/em&gt; of slavery, not double-down on it.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;It’s not fun&lt;/strong&gt;: Agentic coding and AI is taking away all the fun parts of our jobs and leaving us the worst parts.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;It’s not smart&lt;/strong&gt;: It’s just a big copy-paste machine spitting our averages and assuming that what’s there is there for a reason. Generative AI is great at producing &lt;em&gt;complexity&lt;/em&gt; faster but not so great at producing &lt;em&gt;value.&lt;/em&gt; And because it’s able to keep building complexity more than we can, hitting the barrier of unsustainable complexity is going to hit very hard. Humans can see that something isn’t needed or doesn’t make sense anymore and question it. Keep it simple used to be a shared motto. AI just piles on more complexity without revisiting assumptions. That’s &lt;em&gt;scary&lt;/em&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;There are many more reasons I don’t use AI and reject it but they’re not actually very original. If you’re curious, you might want to check out this &lt;a href=&#34;https://benui.ca/blog/why-i-refuse-ai/&#34;&gt;blog post&lt;/a&gt;. It’s so great. He’s got it all and I agree with everything he’s compiled in his list.&lt;/p&gt;
+&lt;h2 id=&#34;chapter-6-but-cant-we-use-ai-for-some-things&#34;&gt;Chapter 6: But can’t we use “AI” for some things?&lt;/h2&gt;
+&lt;p&gt;I hear from friends sometimes that it’s all about balance and that LLMs can be good at some things. While this might be true, I reject that line of reasoning because that’s how we forget to evaluate something as a whole. Especially since the technocratic side is setting the starting point for the discourse at 11.&lt;/p&gt;
+&lt;p&gt;We’re not &lt;em&gt;just getting the one thing that AI can be good at&lt;/em&gt; (code reviews, maybe?), we’re getting &lt;em&gt;the full thing&lt;/em&gt;. The desolated landscapes, the compromised and more expensive power grid, the higher prices of personal computers and phones, the loss of humanity in our daily work, the intensification of manufactured loneliness.&lt;/p&gt;
+&lt;p&gt;Is getting a fancy code review tool worth it? Is losing your ability to know whether a thought or sentence is yours or just implanted by a bot worth having a job (and not even the one described in the contract you signed) for an extra year or two?&lt;/p&gt;
+&lt;h2 id=&#34;status-check&#34;&gt;Status Check&lt;/h2&gt;
+&lt;p&gt;As someone who has kept on doing what they were doing before the advent of AI and keeping a watchful eye, I’ve noticed patterns emerging:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;While not entirely new, I find myself more and more in meetings where I’m the dominant voice. Sometimes it feels like I&amp;rsquo;m the &lt;em&gt;only&lt;/em&gt; voice and it&amp;rsquo;s not because I seek the attention (although I do like entertaining people). Dare I say we&amp;rsquo;re seeing some zombie meat proxies?&lt;/li&gt;
+&lt;li&gt;I&amp;rsquo;m amazed to see engineers I used to respect unable to describe the work they&amp;rsquo;ve just done. I don&amp;rsquo;t even mean describing the &lt;em&gt;&lt;strong&gt;how&lt;/strong&gt;&lt;/em&gt; because that wouldn&amp;rsquo;t be so surprising given that agentic coding would move &lt;em&gt;that&lt;/em&gt; further away from consciousness. I actually mean a failure to describe the &lt;em&gt;&lt;strong&gt;what&lt;/strong&gt;&lt;/em&gt;. What it is that the feature included or did not include.&lt;/li&gt;
+&lt;li&gt;I don&amp;rsquo;t hate my peers but I hate seeing them get worse at their job. Sometimes, I find myself discouraged and shaking my head in disbelief. I&amp;rsquo;m watching the decay, disinterest, and disengagement accelerate as the zombie looks become more prevalent. I want to see joy and life back in your eyes, friends.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;what-now&#34;&gt;What Now?&lt;/h2&gt;
+&lt;p&gt;Regardless of whether any of the upward chain realizes this or not, I&amp;rsquo;m paid to &lt;em&gt;care&lt;/em&gt;. I care about doing honest, good work. I&amp;rsquo;m a good engineer with solid fundamentals but I&amp;rsquo;m no genius. My main feature is that I care about the quality of the work. When I listen to mandates and instructions about shifting our practices to an AI SDLC, I worry that this is going to get us more and more disconnected with the actual output, how features get used, how things connect together and that disconnect is just going to make it harder and harder to care about it.&lt;/p&gt;
+&lt;p&gt;All the signals are leading me to think that I should &lt;em&gt;not&lt;/em&gt; care and that, for a creative person like me, means going down a road of energy-draining busy work.&lt;/p&gt;
+&lt;p&gt;It’s worth asking why that might seem acceptable. Who would want their workforce to risk losing all care for their work?&lt;/p&gt;
+&lt;p&gt;It’s hard to even think of some reasonable answer but &lt;a href=&#34;https://raphus.social/@MaddieM4/117564805344278606&#34;&gt;MaddieM4 had this to say&lt;/a&gt;:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Something that I think finally clicked into my head about what our industry has largely become, is that complicity is literally the central thing SWEs are being paid for right now.
+It&amp;rsquo;s not for skill - they don&amp;rsquo;t care about atrophying that, they&amp;rsquo;re trying to obviate the need for it, and it doesn&amp;rsquo;t take much to function as an accountability sink. Part of the vision is that any old schmuck can be a meat puppet stamping LGTM on vibe-coded, vibe-reviewed PRs.
+What they&amp;rsquo;re paying for is someone to participate in their vision of the future, even as it guts their own economic bargaining position, and a hundred facets of the commons. And a lot of people aren&amp;rsquo;t in a position to say no, even to a deal as transparently rotten as that.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id=&#34;what-can-we-do&#34;&gt;What can we do?&lt;/h2&gt;
+&lt;p&gt;If some of my words resonated with you, you might wonder what&amp;rsquo;s there to do. I&amp;rsquo;m going to &lt;em&gt;seed&lt;/em&gt; a list of suggestions but that&amp;rsquo;s where we can collectively get creative, spontaneous, courageous and all pitch in to create positive momentum.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Acknowledge that being critical doesn&amp;rsquo;t necessarily mean that you&amp;rsquo;re &lt;em&gt;negative.&lt;/em&gt; We&amp;rsquo;re being critical because &lt;em&gt;we care&lt;/em&gt; about doing what&amp;rsquo;s right and we want to fix things that are wrong. We&amp;rsquo;re optimistic that others could get on board and participate in stopping us from a bleak future.&lt;/li&gt;
+&lt;li&gt;Don&amp;rsquo;t participate in the AI sociopaths&amp;rsquo; vision of the future. If that future isn&amp;rsquo;t one that you &lt;em&gt;desire&lt;/em&gt;, opt-out and follow the path that inspires you. Even if it&amp;rsquo;s doomed to fail, that adventure will have been your own.&lt;/li&gt;
+&lt;li&gt;Don&amp;rsquo;t cave in to the treats of &lt;em&gt;being left behind&lt;/em&gt;. If enough of us stay behind, we can carve ourselves a cozy, fun and empathic group of people that we have a great time with.&lt;/li&gt;
+&lt;li&gt;Most of all, do &lt;strong&gt;what you think is right&lt;/strong&gt; and not &lt;strong&gt;what you think you need to do because you don&amp;rsquo;t have a choice&lt;/strong&gt;. Corrupting your ethics, morale and discarding your intuition is admitting defeat without fighting back. Don&amp;rsquo;t wait for others to lead the way. The more of us are fighting back, the easier it is going to make it for others to join. And there are more of us than there are of them. I’ll repeat because it’s easy to forget: &lt;strong&gt;There are more of us than there are of them&lt;/strong&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Lastly, think of the kids. I have two of those. Call them teen or young adults. Sometimes they see the news and they tell me that they feel defeated when thinking of their future. My daughter essentially said to us on Wednesday this week “what’s the point in even trying to fight?”. It really saddened me and also got me to passionately talk about finding meaning in doing what you think is right. Life isn’t meant to be always comfortable and easy. We find meaning in doing hard things and doing what we believe in.&lt;/p&gt;
+&lt;p&gt;I like to butcher &lt;a href=&#34;https://www.goodreads.com/quotes/341391-it-was-the-best-of-times-it-was-the-worst&#34;&gt;Charles Dickens&amp;rsquo; famous quote&lt;/a&gt; and just say: &lt;em&gt;The worst of times are the best of times&lt;/em&gt;. And, by that, I just mean that in a few years, it’s not the times where you just cruised and did the easy thing that you’ll remember and tell stories of. It’s going to be the &lt;em&gt;hard&lt;/em&gt; times. Those will be the stories worth sharing and the ones that will bring a smile and sense of a purposeful life well lived.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;further-reading&#34;&gt;Further reading&lt;/h2&gt;
+&lt;h3 id=&#34;better-blog-posts-from-my-rss-feed&#34;&gt;Better blog posts from my RSS feed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://violetpixel.com/blog/2026-11-17-we-need-smart-people-who-give-a-shit/&#34;&gt;We Need Smart People Who Give a Shit&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://benui.ca/blog/why-i-refuse-ai/&#34;&gt;Why I Refuse To Use &amp;ldquo;AI&amp;rdquo;&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;http://anthonymoser.github.io/writing/ai/haterdom/2025/08/26/i-am-an-ai-hater.html&#34;&gt;I Am an AI Hater&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://dustycloud.org/blog/faulty-towers-vibe-sickness-and-the-vibe-bobsled/&#34;&gt;Faulty Towers, Vibe Sickness, and the vibe bobsled&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;communities&#34;&gt;Communities&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://humancrafted.discourse.group/&#34;&gt;Humancrafted&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://handcraftedcode.org/&#34;&gt;Handcrafted code&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://baccyflap.com/noai/&#34;&gt;No AI webring&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;youtube-channels&#34;&gt;YouTube Channels&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.youtube.com/@BaldurBjarnason&#34;&gt;Baldur Bjarnason&lt;/a&gt;: He talks about tech, AI and isn’t following the “algorithm”.
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.youtube.com/watch?v=dr-Reb0VltA&#34;&gt;“AI” might be the end of our careers as software developers&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.youtube.com/watch?v=rlh0U2aHUA4&#34;&gt;Developers have been promoted into incompetence&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.youtube.com/@VanessaWing%C3%A5rdh&#34;&gt;Vanessa Wingårdh&lt;/a&gt;: She does interesting research on topics that include tech and AI. It rarely feels good but she does good work even if her thumbnails are optimized for clicks.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;music&#34;&gt;Music&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.youtube.com/@LukeNickleMusic/videos&#34;&gt;Luke Nickle&lt;/a&gt;: He’s a folk singer/musician writing protest songs against Big Tech and AI.
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.youtube.com/watch?v=Z_mzYS-ET8o&#34;&gt;Fuck your AI&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.youtube.com/watch?v=ZBvLadXo7XA&#34;&gt;hey ai come train on this song&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.youtube.com/watch?v=LBzxaIwKons&#34;&gt;Spencer Krug’s How We Have to Live&lt;/a&gt;: A track that linger’s with me when I want to hear of the struggles of living true to yourself in a world that wants to bend you a different way.
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;It’s how we have to live versus how we have to live with ourselves&lt;/strong&gt;.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;news&#34;&gt;News&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.baldurbjarnason.com/2026/out-of-the-ai-crisis-halloween-sale-and-launch/&#34;&gt;Out of the AI Crisis Premium Newsletter&lt;/a&gt;: From Baldur Bjarnason listed in the YouTube channels. Delivered weekly with curated collection of contents.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;books&#34;&gt;Books&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://en.wikipedia.org/wiki/A_Paradise_Built_in_Hell&#34;&gt;https://en.wikipedia.org/wiki/A_Paradise_Built_in_Hell&lt;/a&gt;: A beautiful book that might go even beyond what the author intended. If you fear of the industry or civilization collapsing, take comfort knowing that it could get you to experience living freely the way you’ve always meant to be.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://charleseisenstein.org/books/the-more-beautiful-world-our-hearts-know-is-possible/&#34;&gt;The More Beautiful World Our Hearts Know Is Possible&lt;/a&gt;: I’ve never read the book because I’m scared it doesn’t live up to the title. But I’ve listened to Charles Eisenstein talk and it’s the idea that, while we can’t laid out a concrete logical and rational plan for a dramatically better world, we all have this intuition that it is possible and if we’d just allow ourselves to follow our hearts, it could be enough.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+    </item>
     
     <item>
       <title>A Pitch to Software Makers</title>
