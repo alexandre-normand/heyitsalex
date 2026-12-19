@@ -69,34 +69,44 @@ After figuring out a rough dependency graph between accounts, I figured that get
 
 Evening after evening, I’d have her go through her notebook and try and identify what could be the password for her hotmail account. Here’s a reenactment:
 
-Mother: Dolphin120March
-Me: No
-Mother: light61god
-Me: Hum, doesn’t work
-Mother: Dolphin120March
-Me (turning back in hesitation): No luck
-Mother: light61god
-Me: Didn’t we try this one already? Nah, that’s not it.
-Mother: dog1nf1elds
-Me: Hold on. No, that’s not it either.
-Mother: light61god
-Me: No, we just tried that one.
-Mother: Are you sure? Can you try it?
-Me: Nope, that’s not it.
+- Mother: Dolphin120March
+- Me: No
+- Mother: light61god
+- Me: Hum, doesn’t work
+- Mother: Dolphin120March
+- Me (turning back in hesitation): No luck
+- Mother: light61god
+- Me: Didn’t we try this one already? Nah, that’s not it.
+- Mother: dog1nf1elds
+- Me: Hold on. No, that’s not it either.
+- Mother: light61god
+- Me: No, we just tried that one.
+- Mother: Are you sure? Can you try it?
+- Me: Nope, that’s not it.
+
 If you’ve never seen [Louis CK’s bit about kids asking questions](https://www.youtube.com/watch?v=vajoYW9p5l0), albeit a was a very different story, this somehow felt almost the same. It was a quick back and forth that felt to me like it would never end. Never. A few days later (I “had” a few other things to do before we could go back to unlocking her accounts), we try again.
-Mother: Dolphin120March
-Me: No, we’ve already tried this one. 
-Mother: What about light61god?
-Me: No, that’s not it
+
+- Mother: Dolphin120March
+- Me: No, we’ve already tried this one. 
+- Mother: What about light61god?
+- Me: No, that’s not it
+
 At this point, I’m not even typing anymore. 
-Mother: Dolphin121June
-Me: No, we’ve gone over that one already.
+
+- Mother: Dolphin121June
+- Me: No, we’ve gone over that one already.
+
 Dramatic silence.
-Me: Hold on, what did you just say? 
+
+- Me: Hold on, what did you just say? 
+
 And that’s how we finally got the password to one account that was used as a recovery for another account which was the verification email for her bank account and many others. 
+
 The point of this side-story is that cognition (the fancy word for using your brain) is pretty cool and we take it for granted. I don’t know how my mother got into that state. She retired and moved where she didn’t have as many friendly neighbors to socialize with. She stopped challenging herself without even realizing it. Or at least, that's my unverified hypothesis but it’s not like doctors have proposed a better one. Officially, they still don’t know. 
+
 It’s too late for my mother now. The relationship I can have with her is weird because she confuses me for either my dead uncle or the guy that used to be her landlord. 
 While I’m thankful for having had the chance to live this, however hard it was, I wouldn’t want to impose that on my wife or kids. For one, they saw my mother struggle, they tried helping and they still talk about it. It was hard for them as well and I don’t think they need to relive this again with *their* parents. I fully intend to keep learning new things and challenging my brain until I’m dead. In a way, this was her gift to me. The ghost of the future showing me what my life could be like. 
+
 I don’t *know* that turning off our brains and delegating our work to AI agents will inevitably lead to cognitive decline as severe as what my mother has but I’m certainly not inclined to want to test that out. If there’s even a chance that it *could,* it’s enough for me to know my path.
 
 ## Chapter 5: Non-negotiables
